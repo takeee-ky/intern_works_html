@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+
+    <title>Number guessing game</title>
+
+    <style>
+        * {
+        box-sizing: border-box;
+        }
+
+        p {
+        color: purple;
+        margin: 0.5em 0;
+        }
+        * {
+        box-sizing: border-box;
+        }
+
+        p {
+        color: purple;
+        margin: 0.5em 0;
+        }
+
+    </style>
+  </head>
+
+    <section></section>
+    <section></section>
+
+    <script>
+        // 以下のコードを修正
+
+        let myName = "Default";
+        myName = "Chris";
+
+        let myAge = 42;
+
+        // 以下のコードは編集しないでください。
+
+        const section = document.querySelector("section");
+        const para1 = document.createElement("p");
+        const para2 = document.createElement("p");
+        para1.textContent = myName;
+        para2.textContent = `In 20 years, I will be ${myAge + 20}`;
+        section.appendChild(para1);
+        section.appendChild(para2);
+
+    </script>
+</html>
